@@ -1,0 +1,1024 @@
+{
+    "summary": {
+        "total_auth_logs": 192,
+        "successful_logins": 36,
+        "failed_logins": 156,
+        "unique_auth_ips": 6,
+        "web_requests": 202
+    },
+    "brute_force_alerts": [
+        {
+            "alert": "Possible Brute Force Attack",
+            "ip": "192.168.1.15",
+            "failed_attempts": 60
+        },
+        {
+            "alert": "Possible Brute Force Attack",
+            "ip": "203.0.113.5",
+            "failed_attempts": 60
+        },
+        {
+            "alert": "Possible Brute Force Attack",
+            "ip": "198.51.100.8",
+            "failed_attempts": 36
+        }
+    ],
+    "web_alerts": [
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "192.168.1.50",
+            "url": "/login",
+            "status": "401"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        },
+        {
+            "alert": "Unauthorized Access Attempt",
+            "ip": "203.0.113.25",
+            "url": "/admin",
+            "status": "403"
+        }
+    ]
+}
